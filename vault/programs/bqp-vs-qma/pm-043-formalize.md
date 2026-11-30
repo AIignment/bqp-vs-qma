@@ -6,7 +6,7 @@ title: "Formalize BQP versus QMA in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/bqp-vs-qma/#step-pm-043-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of BQP ver
 ### Unlocks
 
 - [[programs/bqp-vs-qma/pm-043-frontier|Map barriers, subcases & attack frontier for BQP versus QMA]]
+- [[programs/bqp-vs-qma/frt_873ab7307d37|Push the frontier: BQP versus QMA]]
 
 <!-- agihome:end -->
 

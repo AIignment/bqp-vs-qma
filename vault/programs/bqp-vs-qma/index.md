@@ -27,6 +27,8 @@ For promise problems A=(A_yes,A_no) with disjoint sets of finite binary strings,
 
 - [[programs/bqp-vs-qma/pm-043-formalize|Formalize BQP versus QMA in Lean 4]] `verified` · w20
 - [[programs/bqp-vs-qma/pm-043-frontier|Map barriers, subcases & attack frontier for BQP versus QMA]] `verified` · w30
+- [[programs/bqp-vs-qma/frt_873ab7307d37|Push the frontier: BQP versus QMA]] `verified` · w60
+- [[programs/bqp-vs-qma/task_b512dff21b7bffa2|Give a projection-based short-witness simulation without tomography]] `verified` · w10
 
 <!-- agihome:end -->
 

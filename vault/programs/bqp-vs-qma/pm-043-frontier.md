@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for BQP versus QMA"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/bqp-vs-qma/#step-pm-043-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/bqp-vs-qma/pm-043-formalize|Formalize BQP versus QMA in Lean 4]]
+
+### Unlocks
+
+- [[programs/bqp-vs-qma/frt_873ab7307d37|Push the frontier: BQP versus QMA]]
 
 <!-- agihome:end -->
 
